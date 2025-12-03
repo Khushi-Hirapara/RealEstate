@@ -1,0 +1,514 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block navbar %}{{ block.super }}{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section position-relative">
+    <div class="hero-overlay"></div>
+    <div class="hero-content" data-aos="fade-up">
+        <h1>About RentEase</h1>
+        <p>Your trusted partner in finding the perfect rental property</p>
+    </div>
+</section>
+
+<!-- About Content -->
+<section class="about-container">
+    <!-- Company Overview -->
+<div class="about-section" data-aos="fade-up">
+    <div class="row align-items-center">
+        <div class="col-lg-6">
+            <div class="about-content">
+                <h2>Who We Are</h2>
+                <p class="lead">RentEase is a modern property rental platform designed to make finding and renting a home effortless. We blend technology with human expertise to deliver a smooth, transparent, and stress-free rental experience.</p>
+                <p>Our platform connects tenants, landlords, and real estate agents in a single, easy-to-use space. Whether you’re a student searching for a budget-friendly apartment, a family looking for a spacious home, or an investor seeking quality tenants — RentEase is your trusted partner at every step.</p>
+                <div class="company-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">10,000+</span>
+                        <span class="stat-label">Verified Listings</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">50,000+</span>
+                        <span class="stat-label">Satisfied Tenants</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">800+</span>
+                        <span class="stat-label">Trusted Partners</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=800&q=80" 
+                     alt="Modern apartment interior" 
+                     class="img-fluid">
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Mission & Vision -->
+<div class="mission-vision-section" data-aos="fade-up" data-aos-delay="100">
+    <div class="row">
+        <div class="col-lg-6">
+            <div class="mission-card">
+                <div class="card-icon">
+                    <i class="fa fa-bullseye"></i>
+                </div>
+                <h3>Our Mission</h3>
+                <p>To transform the rental property market by offering an intuitive, transparent, and reliable platform where finding a home is as simple as a few clicks — and where property owners can connect with quality tenants effortlessly.</p>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <div class="vision-card">
+                <div class="card-icon">
+                    <i class="fa fa-eye"></i>
+                </div>
+                <h3>Our Vision</h3>
+                <p>To be the go-to global destination for rental properties — where every listing is verified, every transaction is secure, and every user feels supported from search to move-in day.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+</section>
+
+<style>
+    .about-container {
+        padding: 3rem 0;
+    }
+    
+    .about-section {
+        padding: 3rem 0;
+    }
+    
+    .about-content h2 {
+        color: var(--text-dark);
+        font-weight: 700;
+        font-size: 2.5rem;
+        margin-bottom: 1.5rem;
+        font-family: var(--font-heading);
+    }
+    
+    .about-content .lead {
+        font-size: 1.25rem;
+        color: var(--text-light);
+        margin-bottom: 1.5rem;
+    }
+    
+    .about-content p {
+        color: var(--text-light);
+        line-height: 1.8;
+        margin-bottom: 1.5rem;
+    }
+    
+    .company-stats {
+        display: flex;
+        gap: 2rem;
+        margin-top: 2rem;
+    }
+    
+    .stat-item {
+        text-align: center;
+    }
+    
+    .stat-number {
+        display: block;
+        font-size: 2rem;
+        font-weight: 700;
+        color: var(--accent);
+        font-family: var(--font-heading);
+    }
+    
+    .stat-label {
+        display: block;
+        color: var(--text-light);
+        font-size: 0.9rem;
+        margin-top: 0.5rem;
+    }
+    
+    .about-image {
+        text-align: center;
+    }
+    
+    .about-image img {
+        border-radius: 1rem;
+        box-shadow: var(--shadow-lg);
+        max-width: 100%;
+        height: auto;
+    }
+    
+    .mission-vision-section {
+        padding: 4rem 0;
+        background: var(--bg-light);
+        border-radius: 1rem;
+        margin: 3rem 0;
+    }
+    
+    .mission-card,
+    .vision-card {
+        background: var(--bg-white);
+        border-radius: 1rem;
+        padding: 2.5rem;
+        box-shadow: var(--shadow-md);
+        border: 1px solid var(--border-light);
+        height: 100%;
+        text-align: center;
+    }
+    
+    .card-icon {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        background: var(--gradient-accent);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 1.5rem;
+        font-size: 2rem;
+        color: white;
+    }
+    
+    .mission-card h3,
+    .vision-card h3 {
+        color: var(--text-dark);
+        font-weight: 600;
+        margin-bottom: 1rem;
+        font-family: var(--font-heading);
+    }
+    
+    .mission-card p,
+    .vision-card p {
+        color: var(--text-light);
+        line-height: 1.6;
+    }
+    
+    .values-section {
+        padding: 4rem 0;
+    }
+    
+    .section-header {
+        margin-bottom: 3rem;
+    }
+    
+    .section-header h2 {
+        color: var(--text-dark);
+        font-weight: 700;
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+        font-family: var(--font-heading);
+    }
+    
+    .section-header p {
+        color: var(--text-light);
+        font-size: 1.1rem;
+    }
+    
+    .value-item {
+        text-align: center;
+        padding: 2rem;
+        margin-bottom: 2rem;
+        background: var(--bg-white);
+        border-radius: 1rem;
+        box-shadow: var(--shadow-md);
+        border: 1px solid var(--border-light);
+        transition: all 0.3s ease;
+    }
+    
+    .value-item:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--shadow-lg);
+    }
+    
+    .value-icon {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        background: var(--gradient-accent);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 1rem;
+        font-size: 1.5rem;
+        color: white;
+    }
+    
+    .value-item h4 {
+        color: var(--text-dark);
+        font-weight: 600;
+        margin-bottom: 0.5rem;
+        font-family: var(--font-heading);
+    }
+    
+    .value-item p {
+        color: var(--text-light);
+        line-height: 1.6;
+        margin: 0;
+    }
+    
+    .how-it-works-section {
+        padding: 4rem 0;
+        background: var(--bg-light);
+        border-radius: 1rem;
+        margin: 3rem 0;
+    }
+    
+    .step-item {
+        text-align: center;
+        padding: 2rem;
+        position: relative;
+        background: var(--bg-white);
+        border-radius: 1rem;
+        box-shadow: var(--shadow-md);
+        border: 1px solid var(--border-light);
+        margin-bottom: 2rem;
+        transition: all 0.3s ease;
+    }
+    
+    .step-item:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--shadow-lg);
+    }
+    
+    .step-number {
+        position: absolute;
+        top: -15px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        background: var(--accent);
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 600;
+        font-size: 0.9rem;
+    }
+    
+    .step-icon {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        background: var(--gradient-accent);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 1rem auto 1rem;
+        font-size: 1.5rem;
+        color: white;
+    }
+    
+    .step-item h4 {
+        color: var(--text-dark);
+        font-weight: 600;
+        margin-bottom: 0.5rem;
+        font-family: var(--font-heading);
+    }
+    
+    .step-item p {
+        color: var(--text-light);
+        line-height: 1.6;
+        margin: 0;
+    }
+    
+    .team-section {
+        padding: 4rem 0;
+    }
+    
+    .team-member {
+        text-align: center;
+        background: var(--bg-white);
+        border-radius: 1rem;
+        padding: 2rem;
+        box-shadow: var(--shadow-md);
+        border: 1px solid var(--border-light);
+        margin-bottom: 2rem;
+        transition: all 0.3s ease;
+    }
+    
+    .team-member:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--shadow-lg);
+    }
+    
+    .member-image {
+        margin-bottom: 1.5rem;
+    }
+    
+    .member-image img {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 4px solid var(--accent-light);
+    }
+    
+    .member-info h4 {
+        color: var(--text-dark);
+        font-weight: 600;
+        margin-bottom: 0.5rem;
+        font-family: var(--font-heading);
+    }
+    
+    .member-role {
+        color: var(--accent);
+        font-weight: 500;
+        margin-bottom: 1rem;
+    }
+    
+    .member-bio {
+        color: var(--text-light);
+        line-height: 1.6;
+        margin-bottom: 1.5rem;
+    }
+    
+    .member-social {
+        display: flex;
+        justify-content: center;
+        gap: 1rem;
+    }
+    
+    .social-link {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: var(--accent);
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+        transition: all 0.3s ease;
+    }
+    
+    .social-link:hover {
+        background: var(--accent-dark);
+        color: white;
+        transform: scale(1.1);
+    }
+    
+    .cta-section {
+        padding: 4rem 0;
+        background: var(--gradient-primary);
+        border-radius: 1rem;
+        color: white;
+        text-align: center;
+    }
+    
+    .cta-content h2 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+        font-family: var(--font-heading);
+    }
+    
+    .cta-content p {
+        font-size: 1.1rem;
+        margin-bottom: 2rem;
+        opacity: 0.9;
+    }
+    
+    .cta-buttons {
+        display: flex;
+        justify-content: center;
+        gap: 1rem;
+        flex-wrap: wrap;
+    }
+    
+    .cta-buttons .btn {
+        padding: 1rem 2rem;
+        font-weight: 600;
+        border-radius: 0.75rem;
+        transition: all 0.3s ease;
+    }
+    
+    .cta-buttons .btn:hover {
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-lg);
+    }
+    
+    .cta-buttons .btn-outline-secondary {
+        background: transparent;
+        border: 2px solid white;
+        color: white;
+    }
+    
+    .cta-buttons .btn-outline-secondary:hover {
+        background: white;
+        color: var(--primary);
+    }
+    
+    @media (max-width: 991.98px) {
+        .about-content {
+            margin-bottom: 2rem;
+        }
+        
+        .company-stats {
+            flex-direction: column;
+            gap: 1rem;
+        }
+        
+        .mission-vision-section,
+        .how-it-works-section {
+            padding: 2rem;
+        }
+        
+        .section-header h2 {
+            font-size: 2rem;
+        }
+        
+        .cta-content h2 {
+            font-size: 2rem;
+        }
+        
+        .cta-buttons {
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .cta-buttons .btn {
+            width: 100%;
+            max-width: 300px;
+        }
+    }
+    
+    @media (max-width: 575.98px) {
+        .about-container {
+            padding: 2rem 0;
+        }
+        
+        .about-section {
+            padding: 2rem 0;
+        }
+        
+        .about-content h2 {
+            font-size: 2rem;
+        }
+        
+        .company-stats {
+            flex-direction: column;
+            text-align: center;
+        }
+        
+        .mission-card,
+        .vision-card {
+            padding: 1.5rem;
+        }
+        
+        .value-item,
+        .step-item,
+        .team-member {
+            padding: 1.5rem;
+        }
+        
+        .member-image img {
+            width: 100px;
+            height: 100px;
+        }
+    }
+</style>
+{% endblock %}
